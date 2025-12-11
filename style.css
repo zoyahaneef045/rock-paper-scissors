@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    height: 100vh;
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+}
+
+h1 {
+    font-size: 3.2rem;
+    margin-bottom: 40px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    font-size: 45px;
+    width: 110px;
+    height: 110px;
+    margin: 15px;
+    border: none;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 0 15px rgba(255, 255, 255, 0.1);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.35),
+        inset 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+
+.results {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-top: 30px;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+.scores {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    opacity: 0.9;
+}
+
+.win {
+    color: #00ff8a;
+    text-shadow: 0 0 15px #00ff8a;
+}
+
+.loss {
+    color: #ff3e64;
+    text-shadow: 0 0 15px #ff3e64;
+}
+
+.draw {
+    color: #ffe066;
+    text-shadow: 0 0 10px #ffe066;
+}
